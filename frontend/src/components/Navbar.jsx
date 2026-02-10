@@ -33,7 +33,7 @@ const Navbar = () => {
               <a
                 key={link.name}
                 href={link.href}
-                className="font-mono text-xs uppercase tracking-wider text-[#232323] hover:opacity-70 transition-opacity"
+                className="font-mono text-xs uppercase tracking-wider text-[#232323] hover:text-[#38FF62] transition-colors"
               >
                 {link.name}
               </a>
@@ -68,7 +68,7 @@ const Navbar = () => {
               <a
                 key={link.name}
                 href={link.href}
-                className="block font-mono text-sm uppercase tracking-wider text-[#232323] hover:opacity-70"
+                className="block font-mono text-sm uppercase tracking-wider text-[#232323] hover:text-[#38FF62] transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {link.name}

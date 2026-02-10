@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowDown, Github, Linkedin, Mail } from 'lucide-react';
+import { ArrowDown, Github, Linkedin, Mail, Download } from 'lucide-react';
 import { personalInfo } from '../data/mock';
 
 const Hero = () => {
@@ -10,7 +10,7 @@ const Hero = () => {
           {/* Label */}
           <div className="mb-8">
             <span className="label-text inline-flex items-center gap-2">
-              <span className="w-2 h-2 bg-[#38FF62] inline-block"></span>
+              <span className="w-2 h-2 bg-[#38FF62] inline-block animate-pulse"></span>
               {personalInfo.title}
             </span>
           </div>
@@ -34,6 +34,15 @@ const Hero = () => {
             </a>
             <a href="#contact" className="btn-primary inline-flex items-center gap-2">
               Get In Touch
+            </a>
+            <a 
+              href={personalInfo.resumeUrl} 
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary inline-flex items-center gap-2 hover:bg-[#38FF62] hover:border-[#38FF62] hover:text-[#232323] transition-all"
+            >
+              <Download className="w-4 h-4" />
+              Resume
             </a>
           </div>
 
